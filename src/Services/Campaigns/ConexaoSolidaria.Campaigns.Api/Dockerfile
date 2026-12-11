@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:10.0.300 AS build
 WORKDIR /src
 COPY . .
 RUN dotnet publish src/Services/Campaigns/ConexaoSolidaria.Campaigns.Api/ConexaoSolidaria.Campaigns.Api.csproj -c Release -o /app/publish /p:UseAppHost=false
